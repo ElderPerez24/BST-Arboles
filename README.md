@@ -129,3 +129,8 @@ Si ya se agregaron todos los cambios de una vez, también se puede hacer un solo
 git add .
 git commit -m "feat: resolver ejercicios BST"
 ```
+## Evidencias
+
+Las capturas de compilación, ejecución, pruebas y subida a GitHub se encuentran en el siguiente archivo:
+
+[evidencias/Tarea arboles.pdf](evidencias/Tarea arboles.pdf)
